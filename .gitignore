@@ -1,0 +1,59 @@
+# Environnements Python
+venv/
+env/
+.venv/
+ENV/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Données brutes
+data/learn/
+data/test/
+data/raw/
+data_resplit_80_20/
+
+# Fichiers CSV générés
+data/csv/
+*.csv
+
+# Modèles entraînés
+models/
+*.pkl
+*.joblib
+*.sav
+
+# Logs
+logs/
+*.log
+
+# Résultats / sorties
+outputs/
+reports/
+figures/
+
+# Variables d'environnement
+.env
+.env.local
+
+# Archives
+*.zip
+*.tar
+*.gz
+*.rar
+
+# Cache librairies
+.cache/
